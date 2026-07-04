@@ -1,0 +1,22 @@
+# Dépendances (reconstructibles avec `npm install`)
+node_modules/
+
+# Fichiers produits par le build (reconstructibles avec `npm run build`)
+dist/
+dist-ssr/
+
+# Secrets et configuration locale — NE JAMAIS publier
+.env
+.env.local
+.env.*.local
+
+# Journaux
+*.log
+npm-debug.log*
+
+# Fichiers d'éditeurs et de système
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
